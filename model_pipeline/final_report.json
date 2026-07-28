@@ -1,0 +1,18 @@
+{
+  "model": "paceweighted_ols_w1/(d2+1/4)",
+  "design": "hinge",
+  "n_train": 709,
+  "test_mae": 6.425799359417681,
+  "test_rmse": 10.63864394021576,
+  "test_mae_normal": 5.301163450126687,
+  "mae_floor": 4.942552277513082,
+  "r2_ceiling": 0.8950172864301964,
+  "over_floor": 0.358611172613605,
+  "pct_of_floor": 93.23523645351787,
+  "test_r2_normal": 0.8876169869957014,
+  "pct_of_r2_ceiling": 99.1731668709985,
+  "band_a": 0.9696049813522112,
+  "band_c": 0.5463496778046101,
+  "band_coverage_normal": 0.9942857142857143,
+  "band_mean_width": 20.67311781680941
+}

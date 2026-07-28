@@ -1,0 +1,69 @@
+{
+  "model": "paceweighted_ols_w1/(d2+1/4)",
+  "design": "hinge",
+  "intercept_min": 4.737031806052521,
+  "coefficients": {
+    "Distance_km": 3.019628323241157,
+    "Preparation_Time_min": 0.9866228768372548,
+    "exp_capped": -0.9972164050311808,
+    "Weather=Windy": 2.8126040674109833,
+    "Weather=Rainy": 4.855514027227678,
+    "Weather=Foggy": 6.8421886376661325,
+    "Weather=Snowy": 10.209908358420225,
+    "Traffic_Level=Medium": 4.96640588203302,
+    "Traffic_Level=High": 9.937339780227475
+  },
+  "baseline_mae_normal": 5.301163450126687,
+  "permutation": {
+    "Distance_km": {
+      "mean": 16.118547015987314,
+      "sd": 0.9798961232915935
+    },
+    "Preparation_Time_min": {
+      "mean": 4.93825409322891,
+      "sd": 0.49582498367689104
+    },
+    "exp_capped": {
+      "mean": 0.6748742393582138,
+      "sd": 0.13462403832282177
+    },
+    "Weather=Windy": {
+      "mean": 0.18052033813915183,
+      "sd": 0.05387512495045063
+    },
+    "Weather=Rainy": {
+      "mean": 0.6344149029975141,
+      "sd": 0.1454012425608887
+    },
+    "Weather=Foggy": {
+      "mean": 0.4698110861617215,
+      "sd": 0.13531035133811448
+    },
+    "Weather=Snowy": {
+      "mean": 0.24863042180586997,
+      "sd": 0.14010464118002774
+    },
+    "Traffic_Level=Medium": {
+      "mean": 0.9003361292420455,
+      "sd": 0.16035939081805312
+    },
+    "Traffic_Level=High": {
+      "mean": 1.8801831675527627,
+      "sd": 0.24297689597606234
+    }
+  },
+  "shap_mean_abs": {
+    "Distance_km": 15.67724585085705,
+    "Preparation_Time_min": 6.562766131136485,
+    "exp_capped": 1.6896340300039754,
+    "Weather=Windy": 0.49464100994336396,
+    "Weather=Rainy": 1.7095883662392144,
+    "Weather=Foggy": 1.3231877102147007,
+    "Weather=Snowy": 1.5846078581353191,
+    "Traffic_Level=Medium": 2.374511735652787,
+    "Traffic_Level=High": 3.2491410202911135
+  },
+  "shap_matches_closed_form": true,
+  "shap_max_abs_gap": 0.0,
+  "n_test": 180
+}

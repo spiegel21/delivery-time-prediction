@@ -1,0 +1,128 @@
+{
+  "n_test": 180,
+  "mae_all": 6.425799359417681,
+  "rmse_all": 10.63864394021576,
+  "mae_normal": 5.301163450126687,
+  "rmse_normal": 7.221952797832972,
+  "bias_normal": 0.36217870402056357,
+  "n_incidents": 5,
+  "n_early_outliers": 0,
+  "incident_rate": 0.027777777777777776,
+  "incident_mean_excess": 45.788056184602475,
+  "incident_share_of_abs_error": 0.1979349771804192,
+  "band_rule": "\u00b1(0.97\u00b7d + 0.5)",
+  "band_coverage_normal": 0.9942857142857143,
+  "band_coverage_all": 0.9666666666666667,
+  "band_mean_width": 20.67311781680941,
+  "by_distance": [
+    {
+      "quintile": 1,
+      "distance_mid": 2.1166666666666663,
+      "mae": 0.9909032132654796,
+      "bias": 0.43013268459833354,
+      "coverage": 1.0
+    },
+    {
+      "quintile": 2,
+      "distance_mid": 5.680277777777778,
+      "mae": 2.3289861314730977,
+      "bias": 0.42938126417426736,
+      "coverage": 1.0
+    },
+    {
+      "quintile": 3,
+      "distance_mid": 10.133611111111112,
+      "mae": 5.140066298088049,
+      "bias": -0.7361279364274788,
+      "coverage": 0.9722222222222222
+    },
+    {
+      "quintile": 4,
+      "distance_mid": 14.069166666666668,
+      "mae": 7.171916454220455,
+      "bias": 1.129149253845167,
+      "coverage": 1.0
+    },
+    {
+      "quintile": 5,
+      "distance_mid": 18.485833333333332,
+      "mae": 10.939504902143957,
+      "bias": 0.575827865096206,
+      "coverage": 1.0
+    }
+  ],
+  "by_weather": [
+    {
+      "level": "Clear",
+      "n": 85,
+      "mae": 4.49325611714232,
+      "bias": -0.22275608510097406
+    },
+    {
+      "level": "Windy",
+      "n": 16,
+      "mae": 4.965949120647305,
+      "bias": -2.1822966300300854
+    },
+    {
+      "level": "Rainy",
+      "n": 46,
+      "mae": 6.194670069141886,
+      "bias": 0.5902915755643052
+    },
+    {
+      "level": "Foggy",
+      "n": 17,
+      "mae": 5.237634105774344,
+      "bias": 1.8193553622487042
+    },
+    {
+      "level": "Snowy",
+      "n": 11,
+      "mae": 8.393367718729587,
+      "bias": 5.377257534861525
+    }
+  ],
+  "by_traffic": [
+    {
+      "level": "Low",
+      "n": 69,
+      "mae": 5.68285423203592,
+      "bias": 0.5839017586138043
+    },
+    {
+      "level": "Medium",
+      "n": 68,
+      "mae": 4.63552586855822,
+      "bias": 0.5904565187370409
+    },
+    {
+      "level": "High",
+      "n": 38,
+      "mae": 5.799234281571914,
+      "bias": -0.44892082670717504
+    }
+  ],
+  "incident_auc": 0.5245980008691873,
+  "incident_auc_ci95": [
+    0.3937904759604991,
+    0.655373464703449
+  ],
+  "incident_auc_shuffled_control": 0.5239895697522816,
+  "n_incidents_full": 26,
+  "incident_label": "out-of-fold residual < -21.8 min (late)",
+  "missing_field_worst_case_cost": {
+    "Weather": {
+      "mae_normal": 9.104020751089891,
+      "over_quote_min": 7.370014020625964
+    },
+    "Traffic_Level": {
+      "mae_normal": 8.302349286926209,
+      "over_quote_min": 5.849713999502392
+    },
+    "Courier_Experience_yrs": {
+      "mae_normal": 6.759996974388861,
+      "over_quote_min": 3.5159001251670756
+    }
+  }
+}

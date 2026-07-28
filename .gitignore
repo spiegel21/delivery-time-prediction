@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# model_pipeline: large binary artifact, rebuilt by final_model.py
+model_pipeline/final_model.pkl
+model_pipeline/__pycache__/
+model_pipeline/candidates/__pycache__/
+
+# written only when optional boosting deps are absent (see bakeoff.py)
+model_pipeline/bakeoff_results_partial.csv
+
+# local-only source material
+project_instructions.pdf
