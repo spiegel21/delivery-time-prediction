@@ -1,8 +1,8 @@
 # SQL Insights
 
 Additional questions worth answering for the Ops team, beyond the five core
-queries in `sql_queries.sql`. Queries reference the same schema (`deliveries`, `delivery_persons`,
-`restaurants`, `orders`) used there.
+queries in `sql_queries.sql`. These run against the same four tables:
+`deliveries`, `delivery_persons`, `restaurants` and `orders`.
 
 ## 1. How much of delivery time is preparation vs. transit?
 
@@ -28,9 +28,9 @@ ORDER BY implied_transit_min DESC;
 
 ## 2. Which restaurant areas are systematically under-resourced with drivers?
 
-A high `delivery_distance_km` relative to peers in the same area, combined
-with a high delivery-person headcount growth lag, is a proxy for "we don't
-have enough drivers assigned near this restaurant cluster."
+Deliveries per active driver, read alongside the average distance and time in
+the same area, is a proxy for "we don't have enough drivers assigned near this
+restaurant cluster."
 
 ```sql
 SELECT
